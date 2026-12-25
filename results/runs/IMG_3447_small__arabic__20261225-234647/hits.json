@@ -1,0 +1,277 @@
+{
+  "grid_size": [
+    12,
+    12
+  ],
+  "mode": "arabic",
+  "bent": true,
+  "enhancement": "Off",
+  "threshold": "Adaptive",
+  "median_fps": 12.52,
+  "full_detect_ratio": 0.042,
+  "median_tracking_feature_residual_px": 0.1,
+  "median_corner_validation_disagreement_px": 0.879,
+  "hits": [
+    {
+      "word": "برتقال",
+      "start": [
+        7,
+        5
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "cells": [
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "ثلج",
+      "start": [
+        11,
+        9
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "cells": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "حمص",
+      "start": [
+        3,
+        1
+      ],
+      "direction": [
+        -1,
+        -1
+      ],
+      "cells": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "صحفي",
+      "start": [
+        4,
+        1
+      ],
+      "direction": [
+        1,
+        1
+      ],
+      "cells": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "قمر",
+      "start": [
+        6,
+        6
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "cells": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "لاعب",
+      "start": [
+        5,
+        11
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "cells": [
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "مشمش",
+      "start": [
+        9,
+        10
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "cells": [
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    }
+  ],
+  "hits_semantics": "accumulated across the run, not the last frame",
+  "best_word_count": 7,
+  "best_frame": 93,
+  "best_time_s": 1.74,
+  "word_seen": {
+    "قمر": {
+      "first_frame": 7,
+      "last_frame": 142,
+      "hits": 148,
+      "seen_once": false
+    },
+    "حمص": {
+      "first_frame": 7,
+      "last_frame": 142,
+      "hits": 136,
+      "seen_once": false
+    },
+    "مشمش": {
+      "first_frame": 7,
+      "last_frame": 142,
+      "hits": 144,
+      "seen_once": false
+    },
+    "صحفي": {
+      "first_frame": 27,
+      "last_frame": 142,
+      "hits": 116,
+      "seen_once": false
+    },
+    "ثلج": {
+      "first_frame": 63,
+      "last_frame": 142,
+      "hits": 80,
+      "seen_once": false
+    },
+    "برتقال": {
+      "first_frame": 75,
+      "last_frame": 142,
+      "hits": 68,
+      "seen_once": false
+    },
+    "لاعب": {
+      "first_frame": 93,
+      "last_frame": 142,
+      "hits": 50,
+      "seen_once": false
+    }
+  }
+}

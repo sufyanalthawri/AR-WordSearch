@@ -1,0 +1,135 @@
+{
+  "schema": "ar-wordsearch/video-eval/1",
+  "run_id": "",
+  "started_at": "2026-12-25T21:37:14",
+  "source": {
+    "path": "",
+    "name": ".mp4",
+    "mode": "video",
+    "fps": 53.49,
+    "frames_total": 2312,
+    "width": 1072,
+    "height": 1920
+  },
+  "language": "arabic",
+  "arabic": true,
+  "words": {
+    "list": [
+      "قمر",
+      "حمص",
+      "ثلج",
+      "صحفي",
+      "لاعب",
+      "ذهبي",
+      "مشمش",
+      "رمادي",
+      "برتقال"
+    ],
+    "total": 9
+  },
+  "environment": {
+    "python": "3.12.5",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "backend": "opencv",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "error": null,
+  "notes": [],
+  "result": {
+    "frames": {
+      "source_total": 2312,
+      "processed": 2312,
+      "stride": 1,
+      "frame_limit": null,
+      "early_stop": false
+    },
+    "grid": {
+      "rows": 12,
+      "cols": 12,
+      "locked_frames": 2312,
+      "lock_pct": 100.0,
+      "full_detect_pct": 4.41
+    },
+    "reading": {
+      "accepted_reads": 538,
+      "frames_with_read": 538,
+      "read_pct": 23.27,
+      "matrix_rows": 12,
+      "matrix_cols": 12
+    },
+    "words": {
+      "total": 9,
+      "found": [
+        "برتقال",
+        "ثلج",
+        "حمص",
+        "ذهبي",
+        "قمر",
+        "لاعب",
+        "مشمش"
+      ],
+      "found_count": 7,
+      "found_pct": 77.8,
+      "found_doubtful": [
+        "رمادي",
+        "صحفي"
+      ],
+      "missing": [],
+      "announced_outside_list": []
+    },
+    "best_frame": {
+      "index": 1305,
+      "second": 24.4,
+      "confirmed_words": [
+        "برتقال",
+        "ثلج",
+        "حمص",
+        "ذهبي",
+        "قمر",
+        "لاعب",
+        "مشمش"
+      ],
+      "confirmed_count": 7
+    },
+    "timings_ms": {
+      "prep": 8.5,
+      "track": 44.61,
+      "read": 235.91,
+      "search": 21.94,
+      "render": 54.66,
+      "frame_median": 101.49,
+      "fps_median": 9.85
+    },
+    "states": {
+      "LOCK": 1,
+      "READ": 611,
+      "TRACK": 1700
+    }
+  },
+  "settings": {
+    "arabic_two_step": true,
+    "bent_free_path": false,
+    "tolerant_search": true,
+    "enhancement": "Off",
+    "quality": "balanced",
+    "max_side": 640,
+    "cell": 56,
+    "t6": false,
+    "motion_blur": false,
+    "mirror": false,
+    "blur_thr": 0.0,
+    "hold_s": 1.0,
+    "threads": 2,
+    "filter": "Gaussian",
+    "threshold": "Adaptive",
+    "edge": "None",
+    "morphology": "None",
+    "morph_k": 3,
+    "tracker": "Hybrid-LK",
+    "inpaint": "None"
+  },
+  "finished_at": "2026-12-25T21:42:50",
+  "duration_s": 335.73
+  
+}

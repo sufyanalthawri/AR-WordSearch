@@ -1,0 +1,361 @@
+{
+  "data_origin": "frames decoded from the supplied input",
+  "input": {
+    "mode": "video",
+    "src_fps": 55.91,
+    "frames_in_source": 3371,
+    "frames_read": 120,
+    "frames_used": 120,
+    "consecutive": true,
+    "frame_size": [
+      1072,
+      1920
+    ]
+  },
+  "backend_switch": "solver.set_t6",
+  "tolerances": {
+    "homography_reproj_px": 1.0,
+    "warp_max_abs": 2.0,
+    "warp_mean_abs": 0.25,
+    "ncc_peak": 0.001,
+    "ncc_map_max": 0.01,
+    "mask_iou": 0.995,
+    "cc_count_ratio": 1.0
+  },
+  "homography": {
+    "available": true,
+    "matches": 220,
+    "inliers_cv2": 220,
+    "inliers_numpy": 220,
+    "common_inliers": 220,
+    "reproj_mean_cv2_px": 0.1908,
+    "reproj_mean_numpy_px": 0.1909,
+    "reproj_max_cv2_px": 1.6346,
+    "reproj_max_numpy_px": 1.6344,
+    "cv2_ms": 0.283,
+    "numpy_ms": 1.858
+  },
+  "warp": {
+    "size": [
+      1072,
+      1920
+    ],
+    "cv2_ms": 13.746,
+    "numpy_ms": 1329.029,
+    "max_abs_diff": 1.0,
+    "mean_abs_diff": 5e-05
+  },
+  "template_matching_ncc": {
+    "available": true,
+    "template": [
+      48,
+      48
+    ],
+    "search_area": [
+      1072,
+      1920
+    ],
+    "peak_cv2": 1.0,
+    "peak_numpy": 1.0,
+    "peak_abs_diff": 0.0,
+    "map_max_abs_diff": 0.00388757,
+    "argmax_cv2": [
+      24,
+      864
+    ],
+    "argmax_numpy": [
+      24,
+      864
+    ],
+    "argmax_same": true,
+    "direct_reference": {
+      "crop": [
+        96,
+        96
+      ],
+      "template": [
+        24,
+        24
+      ],
+      "cv2_vs_direct_max": 0.0013427865,
+      "numpy_vs_direct_max": 0.0
+    },
+    "cv2_ms": 54.045,
+    "numpy_ms": 667.706
+  },
+  "morphology_and_components": {
+    "binary_pixels": 375818,
+    "mask_iou": 1.0,
+    "differing_pixels": 0,
+    "morph_cv2_ms": 5.04,
+    "morph_numpy_ms": 33.942,
+    "components": {
+      "components_a": 262,
+      "components_b": 262,
+      "matched_iou_ge_0.5": 262,
+      "matched_fraction": 1.0,
+      "median_iou": 1.0
+    },
+    "cc_cv2_ms": 8.471,
+    "cc_numpy_ms": 87.725
+  },
+  "pipeline_stages": {
+    "search": {
+      "opencv_ms": 14.298,
+      "t6_ms": 13.141,
+      "ratio": 0.919
+    },
+    "read": {
+      "opencv_ms": 138.891,
+      "t6_ms": 498.985,
+      "ratio": 3.593
+    },
+    "prep": {
+      "opencv_ms": 14.899,
+      "t6_ms": 19.959,
+      "ratio": 1.34
+    },
+    "track": {
+      "opencv_ms": 37.147,
+      "t6_ms": 424.761,
+      "ratio": 11.435
+    },
+    "render": {
+      "opencv_ms": 45.779,
+      "t6_ms": 778.185,
+      "ratio": 16.999
+    }
+  },
+  "end_to_end": {
+    "opencv": {
+      "frames": 120,
+      "median_ms": 109.107,
+      "p95_ms": 243.542,
+      "total_s": 17.242,
+      "states": [
+        "LOCK",
+        "READ",
+        "TRACK"
+      ],
+      "words": [
+        "COOK",
+        "FIG",
+        "HYENA",
+        "LESSON",
+        "LIBRARY",
+        "POLICE",
+        "RICE",
+        "SAND",
+        "SILVER",
+        "SOUP",
+        "TENNIS",
+        "VALLEY"
+      ],
+      "words_seen": [
+        "COOK",
+        "FIG",
+        "HYENA",
+        "LESSON",
+        "LIBRARY",
+        "POLICE",
+        "RICE",
+        "SAND",
+        "SILVER",
+        "SOUP",
+        "TENNIS",
+        "VALLEY"
+      ],
+      "frames_with_words": 114,
+      "grid_frames": 120,
+      "grid_dims": [
+        "14x14"
+      ]
+    },
+    "numpy_t6": {
+      "frames": 120,
+      "median_ms": 1027.967,
+      "p95_ms": 1599.004,
+      "total_s": 131.664,
+      "states": [
+        "LOCK",
+        "READ",
+        "TRACK"
+      ],
+      "words": [
+        "COOK",
+        "FIG",
+        "HYENA",
+        "LESSON",
+        "LIBRARY",
+        "POLICE",
+        "RICE",
+        "SAND",
+        "SILVER",
+        "SOUP",
+        "TENNIS",
+        "VALLEY"
+      ],
+      "words_seen": [
+        "COOK",
+        "FIG",
+        "HYENA",
+        "LESSON",
+        "LIBRARY",
+        "POLICE",
+        "RICE",
+        "SAND",
+        "SILVER",
+        "SOUP",
+        "TENNIS",
+        "VALLEY"
+      ],
+      "frames_with_words": 114,
+      "grid_frames": 120,
+      "grid_dims": [
+        "14x14"
+      ]
+    },
+    "frame_ms_ratio": 9.42,
+    "words_agree": true,
+    "grid_found_both": true,
+    "per_frame_hit_sets_agree": 116,
+    "per_frame_hit_sets_compared": 120,
+    "voted_matrix_frames_compared": 118,
+    "voted_matrix_identical_frames": 38,
+    "voted_matrix_mean_cell_diff_pct": 0.5
+  },
+  "rows": [
+    {
+      "stage": "homography_ransac",
+      "metric": "reproj_mean_px",
+      "opencv_ms": 0.283,
+      "t6_ms": 1.858,
+      "opencv_value": 0.1908,
+      "t6_value": 0.1909,
+      "abs_diff": 0.0,
+      "tolerance": 1.0,
+      "agrees": true
+    },
+    {
+      "stage": "warp",
+      "metric": "max_abs_diff",
+      "opencv_ms": 13.746,
+      "t6_ms": 1329.029,
+      "opencv_value": null,
+      "t6_value": null,
+      "abs_diff": 1.0,
+      "tolerance": 2.0,
+      "agrees": true
+    },
+    {
+      "stage": "warp",
+      "metric": "mean_abs_diff",
+      "opencv_ms": 13.746,
+      "t6_ms": 1329.029,
+      "opencv_value": null,
+      "t6_value": null,
+      "abs_diff": 5e-05,
+      "tolerance": 0.25,
+      "agrees": true
+    },
+    {
+      "stage": "template_matching_ncc",
+      "metric": "peak_score_diff",
+      "opencv_ms": 54.045,
+      "t6_ms": 667.706,
+      "opencv_value": 1.0,
+      "t6_value": 1.0,
+      "abs_diff": 0.0,
+      "tolerance": 0.001,
+      "agrees": true
+    },
+    {
+      "stage": "template_matching_ncc",
+      "metric": "map_max_abs_diff",
+      "opencv_ms": 54.045,
+      "t6_ms": 667.706,
+      "opencv_value": null,
+      "t6_value": null,
+      "abs_diff": 0.00388757,
+      "tolerance": 0.01,
+      "agrees": true
+    },
+    {
+      "stage": "morphology_open3_close7",
+      "metric": "mask_iou",
+      "opencv_ms": 5.04,
+      "t6_ms": 33.942,
+      "opencv_value": null,
+      "t6_value": null,
+      "abs_diff": 0.0,
+      "tolerance": 0.005,
+      "agrees": true
+    },
+    {
+      "stage": "connected_components",
+      "metric": "component_count",
+      "opencv_ms": 8.471,
+      "t6_ms": 87.725,
+      "opencv_value": 262,
+      "t6_value": 262,
+      "abs_diff": 0,
+      "tolerance": 0,
+      "agrees": true
+    },
+    {
+      "stage": "pipeline_search",
+      "metric": "stage_median_ms",
+      "opencv_ms": 14.298,
+      "t6_ms": 13.141,
+      "opencv_value": 14.298,
+      "t6_value": 13.141,
+      "abs_diff": -1.157,
+      "tolerance": null,
+      "agrees": null
+    },
+    {
+      "stage": "pipeline_read",
+      "metric": "stage_median_ms",
+      "opencv_ms": 138.891,
+      "t6_ms": 498.985,
+      "opencv_value": 138.891,
+      "t6_value": 498.985,
+      "abs_diff": 360.094,
+      "tolerance": null,
+      "agrees": null
+    },
+    {
+      "stage": "pipeline_prep",
+      "metric": "stage_median_ms",
+      "opencv_ms": 14.899,
+      "t6_ms": 19.959,
+      "opencv_value": 14.899,
+      "t6_value": 19.959,
+      "abs_diff": 5.06,
+      "tolerance": null,
+      "agrees": null
+    },
+    {
+      "stage": "pipeline_track",
+      "metric": "stage_median_ms",
+      "opencv_ms": 37.147,
+      "t6_ms": 424.761,
+      "opencv_value": 37.147,
+      "t6_value": 424.761,
+      "abs_diff": 387.614,
+      "tolerance": null,
+      "agrees": null
+    },
+    {
+      "stage": "pipeline_render",
+      "metric": "stage_median_ms",
+      "opencv_ms": 45.779,
+      "t6_ms": 778.185,
+      "opencv_value": 45.779,
+      "t6_value": 778.185,
+      "abs_diff": 732.406,
+      "tolerance": null,
+      "agrees": null
+    }
+  ]
+}

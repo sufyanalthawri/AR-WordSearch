@@ -1,0 +1,13 @@
+stage,metric,opencv_ms,t6_ms,opencv_value,t6_value,abs_diff,tolerance,agrees
+homography_ransac,reproj_mean_px,0.283,1.858,0.1908,0.1909,0.0,1.0,True
+warp,max_abs_diff,13.746,1329.029,,,1.0,2.0,True
+warp,mean_abs_diff,13.746,1329.029,,,5e-05,0.25,True
+template_matching_ncc,peak_score_diff,54.045,667.706,1.0,1.0,0.0,0.001,True
+template_matching_ncc,map_max_abs_diff,54.045,667.706,,,0.00388757,0.01,True
+morphology_open3_close7,mask_iou,5.04,33.942,,,0.0,0.005,True
+connected_components,component_count,8.471,87.725,262,262,0,0,True
+pipeline_search,stage_median_ms,14.298,13.141,14.298,13.141,-1.157,,
+pipeline_read,stage_median_ms,138.891,498.985,138.891,498.985,360.094,,
+pipeline_prep,stage_median_ms,14.899,19.959,14.899,19.959,5.06,,
+pipeline_track,stage_median_ms,37.147,424.761,37.147,424.761,387.614,,
+pipeline_render,stage_median_ms,45.779,778.185,45.779,778.185,732.406,,

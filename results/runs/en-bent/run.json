@@ -1,0 +1,145 @@
+{
+  "schema": "ar-wordsearch/video-eval/1",
+  "run_id": "-220922",
+  "started_at": "2026-12-25T22:09:22",
+  "source": {
+    "name": ".mp4",
+    "mode": "video",
+    "fps": 55.91,
+    "frames_total": 3371,
+    "width": 1072,
+    "height": 1920
+  },
+  "language": "latin",
+  "arabic": false,
+  "words": {
+    "list": [
+      "LIBRARY",
+      "SILVER",
+      "LESSON",
+      "POLICE",
+      "VALLEY",
+      "TENNIS",
+      "HYENA",
+      "SAND",
+      "SOUP",
+      "RICE",
+      "COOK",
+      "FIG"
+    ],
+    "total": 12
+  },
+  "environment": {
+    "python": "3.12.5",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "backend": "opencv",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "error": null,
+  "notes": [],
+  "result": {
+    "frames": {
+      "source_total": 3371,
+      "processed": 3371,
+      "stride": 1,
+      "frame_limit": null,
+      "early_stop": false
+    },
+    "grid": {
+      "rows": 14,
+      "cols": 14,
+      "locked_frames": 3371,
+      "lock_pct": 100.0,
+      "full_detect_pct": 4.51
+    },
+    "reading": {
+      "accepted_reads": 868,
+      "frames_with_read": 868,
+      "read_pct": 25.75,
+      "matrix_rows": 14,
+      "matrix_cols": 14
+    },
+    "words": {
+      "total": 12,
+      "found": [
+        "COOK",
+        "FIG",
+        "HYENA",
+        "LESSON",
+        "LIBRARY",
+        "POLICE",
+        "RICE",
+        "SAND",
+        "SILVER",
+        "SOUP",
+        "TENNIS",
+        "VALLEY"
+      ],
+      "found_count": 12,
+      "found_pct": 100.0,
+      "found_doubtful": [],
+      "missing": [],
+      "announced_outside_list": []
+    },
+    "best_frame": {
+      "index": 7,
+      "second": 0.13,
+      "confirmed_words": [
+        "COOK",
+        "FIG",
+        "HYENA",
+        "LESSON",
+        "LIBRARY",
+        "POLICE",
+        "RICE",
+        "SAND",
+        "SILVER",
+        "SOUP",
+        "TENNIS",
+        "VALLEY"
+      ],
+      "confirmed_count": 12
+    },
+    "timings_ms": {
+      "prep": 4.02,
+      "track": 31.34,
+      "read": 88.46,
+      "search": 0.78,
+      "render": 33.12,
+      "frame_median": 95.16,
+      "fps_median": 10.51
+    },
+    "states": {
+      "LOCK": 1,
+      "READ": 880,
+      "TRACK": 2490
+    }
+  },
+  "settings": {
+    "arabic_two_step": false,
+    "bent_free_path": true,
+    "tolerant_search": true,
+    "enhancement": "Off",
+    "quality": "balanced",
+    "max_side": 640,
+    "cell": 56,
+    "t6": false,
+    "motion_blur": false,
+    "mirror": false,
+    "blur_thr": 0.0,
+    "hold_s": 1.0,
+    "threads": 2,
+    "filter": "Gaussian",
+    "threshold": "Adaptive",
+    "edge": "None",
+    "morphology": "None",
+    "morph_k": 3,
+    "tracker": "Hybrid-LK",
+    "inpaint": "None"
+  },
+  "finished_at": "2026-12-25T22:15:48",
+  "duration_s": 385.17,
+  "reproduce": "python -m ar_wordsearch --source \"C:\" --words-text \"LIBRARY SILVER LESSON POLICE VALLEY TENNIS HYENA SAND SOUP RICE COOK FIG\" --bent --enhance 0 --quality balanced --evaluate --output \"results\"",
+  
+}

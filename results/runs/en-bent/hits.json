@@ -1,0 +1,518 @@
+{
+  "grid_size": [
+    14,
+    14
+  ],
+  "mode": "english",
+  "bent": true,
+  "enhancement": "Off",
+  "threshold": "Adaptive",
+  "median_fps": 12.34,
+  "full_detect_ratio": 0.0451,
+  "median_tracking_feature_residual_px": 0.209,
+  "median_corner_validation_disagreement_px": 2.224,
+  "hits": [
+    {
+      "word": "COOK",
+      "start": [
+        5,
+        10
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "cells": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "FIG",
+      "start": [
+        13,
+        7
+      ],
+      "direction": [
+        -1,
+        1
+      ],
+      "cells": [
+        [
+          13,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          9
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "HYENA",
+      "start": [
+        5,
+        8
+      ],
+      "direction": [
+        1,
+        1
+      ],
+      "cells": [
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "LESSON",
+      "start": [
+        1,
+        10
+      ],
+      "direction": [
+        1,
+        -1
+      ],
+      "cells": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "LIBRARY",
+      "start": [
+        12,
+        10
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "cells": [
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "POLICE",
+      "start": [
+        11,
+        5
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "cells": [
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "RICE",
+      "start": [
+        7,
+        5
+      ],
+      "direction": [
+        -1,
+        1
+      ],
+      "cells": [
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "SAND",
+      "start": [
+        13,
+        3
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "cells": [
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          6
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "SILVER",
+      "start": [
+        4,
+        7
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "cells": [
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "SOUP",
+      "start": [
+        4,
+        7
+      ],
+      "direction": [
+        1,
+        -1
+      ],
+      "cells": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "TENNIS",
+      "start": [
+        11,
+        6
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "cells": [
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    },
+    {
+      "word": "VALLEY",
+      "start": [
+        10,
+        13
+      ],
+      "direction": [
+        -1,
+        -1
+      ],
+      "cells": [
+        [
+          10,
+          13
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          5,
+          13
+        ]
+      ],
+      "doubtful": false,
+      "bent": true
+    }
+  ],
+  "hits_semantics": "accumulated across the run, not the last frame",
+  "best_word_count": 12,
+  "best_frame": 7,
+  "best_time_s": 0.13,
+  "word_seen": {
+    "LIBRARY": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 10095,
+      "seen_once": false
+    },
+    "SILVER": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 13460,
+      "seen_once": false
+    },
+    "LESSON": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 6730,
+      "seen_once": false
+    },
+    "POLICE": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 10095,
+      "seen_once": false
+    },
+    "VALLEY": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 6730,
+      "seen_once": false
+    },
+    "TENNIS": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 6730,
+      "seen_once": false
+    },
+    "HYENA": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 3365,
+      "seen_once": false
+    },
+    "SAND": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 3365,
+      "seen_once": false
+    },
+    "SOUP": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 6730,
+      "seen_once": false
+    },
+    "RICE": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 3365,
+      "seen_once": false
+    },
+    "COOK": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 6730,
+      "seen_once": false
+    },
+    "FIG": {
+      "first_frame": 7,
+      "last_frame": 3371,
+      "hits": 10095,
+      "seen_once": false
+    }
+  }
+}
